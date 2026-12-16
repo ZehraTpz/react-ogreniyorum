@@ -1,10 +1,9 @@
-import Login from "./Login"
-import { users } from "./Login"
+import Product from "./Product"
 
 function App() {
   return (
     <div>
-      <Login/>
+    <Product productName="Ayakkabı" price={3200}/>
     </div>
   )
 }

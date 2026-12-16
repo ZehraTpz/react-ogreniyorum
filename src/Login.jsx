@@ -1,6 +1,6 @@
 import React from 'react'
 
-export const users=[
+export  const users=[
     {
         username:'enes',
         password:1
