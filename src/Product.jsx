@@ -5,8 +5,8 @@ function Product(props) {
     <div>
         <div>ÜRÜN BİLGİLERİ</div>
         <div>
-                <div>İsim : Ayakkabı</div>
-                <div>Fiyat : 3200TL</div>
+                <div>İsim : {props.productName} </div>
+                <div>Fiyat : {props.price}</div>
         </div>
         
      
